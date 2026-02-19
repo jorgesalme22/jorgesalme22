@@ -24,12 +24,6 @@ Actualmente estoy cursando el **Grado Superior en Administración de Sistemas In
 
 ---
 
-### 📈 Mis Estadísticas de GitHub
-![Estadísticas de Jorge](https://github-readme-stats.vercel.app/api?username=jorgesalme22&show_icons=true&theme=tokyonight&count_private=true)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=jorgesalme22&layout=compact&theme=tokyonight)
-
----
-
 ### 📫 Conecta conmigo
 - 💼 [LinkedIn](https://www.linkedin.com/in/jorge-salmerón-carrasco/)
 - 📧 [Email](mailto:jorgesalmeroncarrasco@gmail.com)
