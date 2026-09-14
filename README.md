@@ -1,8 +1,8 @@
 # Hola, soy Jorge Salmerón Carrasco 👋 (jorgesalme22)
 
-### 🚀 SysAdmin en formación | Apasionado del Open Source | Entusiasta de la Ciberseguridad
+### 🚀 SysAdmin | Empezando el Máster de Ciberseguridad | Apasionado del Open Source
 
-Actualmente estoy cursando el **Grado Superior en Administración de Sistemas Informáticos en Red (ASIR)** en CampusFP. Mi enfoque principal es la gestión de infraestructuras críticas, la seguridad y el despliegue de servicios en entornos Linux y BSD.
+Soy Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR) por CampusFP. Actualmente curso el Máster en Ciberseguridad en Davante Masterd, con foco en la gestión de infraestructuras críticas, la seguridad y el despliegue de servicios en entornos Linux y BSD.
 
 ---
 
